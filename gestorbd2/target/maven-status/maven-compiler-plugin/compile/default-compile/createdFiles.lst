@@ -1,0 +1,10 @@
+com\mycompany\gestorbd2\App.class
+com\mycompany\gestorbd2\ConexionOracle.class
+module-info.class
+com\mycompany\gestorbd2\InscripcionFrame.class
+com\mycompany\gestorbd2\EstudianteFrame.class
+com\mycompany\gestorbd2\InscripcionFrame$1.class
+com\mycompany\gestorbd2\CursoFrame$1.class
+com\mycompany\gestorbd2\SystemInfo.class
+com\mycompany\gestorbd2\InscripcionFrame$Item.class
+com\mycompany\gestorbd2\CursoFrame.class
